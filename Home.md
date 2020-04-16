@@ -1,9 +1,11 @@
-Welcome to the cv-builder wiki!
+# CV Builder Documentation
 
-Activate Features
+## Activate Features
 * Setup Dashboard
+where does this indent
 
-Admin Dashboard - Editor Privileges
+
+## Admin Dashboard - Editor Privileges
 * Add Job Titles
 * Add User
 * Edit User
