@@ -1,12 +1,13 @@
 # CV Builder Documentation
 
 ## Activate Features
-* Setup Dashboard
-where does this indent
-
+### Install Database
 
 ## Admin Dashboard - Editor Privileges
-* Add Job Titles
+### Add Job Titles
+* Input titles, one per line, into a text box
+* Select from existing titles to edit
+
 * Add User
 * Edit User
 
