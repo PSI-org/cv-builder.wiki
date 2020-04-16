@@ -12,7 +12,7 @@
 * Input titles, one per line, into a text box
 * Select from existing titles to edit
 
-* Add User
-* Edit User
+### Add / Edit Users
+* Select user from dropdown
 
 
